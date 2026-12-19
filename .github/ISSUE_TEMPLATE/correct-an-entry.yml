@@ -1,0 +1,17 @@
+name: Correct an entry
+description: Something in the list is wrong or out of date
+title: "Wrong entry: "
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: A link to the code or the documentation that shows it helps most.
+    validations:
+      required: true
