@@ -34,11 +34,12 @@ const HEADINGS = [
 ];
 
 const LEFT_OUT = new Set([
-  // These run or manage models themselves, so there is no provider key to bring.
-  "sglang", "kserve", "tensorrt-llm", "openllm", "bentoml", "lmdeploy", "xinference", "llama-swap", "enchanted", "krita-ai-diffusion",
+  // It runs or manages models itself, so there is no provider key to bring.
+  // Tools that need no key at all leave by themselves, through needs_no_key.
+  "llama-swap",
   // These work through another program, which holds the key.
-  "claudecode-nvim", "opencode-nvim",
-  // Its website was switched off when we looked on 18 and 19 December 2026.
+  "claudecode-nvim", "opencode-nvim", "wrenai",
+  // Its website was switched off when we looked on 18, 19 and 20 December 2026.
   "monet",
 ]);
 
