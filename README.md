@@ -60,7 +60,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [LibreChat](https://www.librechat.ai/) | Open-source, self-hosted ChatGPT alternative unifying many AI providers with agents, MCP, and RAG. | Your own setup, encrypted | Direct | [Ran it](https://www.byoaik.com/tools/librechat/) |
 | [LobeChat](https://lobehub.com/)<br><sub>own licence</sub> | Polished open-source AI chat UI/PWA with 40+ provider support, plugins, and multi-modal features. | Your own setup, encrypted | Direct | [Ran it](https://www.byoaik.com/tools/lobechat/) |
 | [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) | Free Android app for chatting with GGUF models entirely on-device, or remote providers using your own API key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/maid/) |
-| [NextChat](https://nextchat.club/) | Light and fast, self-hostable AI chat UI where you bring your own provider keys. | Your device | Direct, if you run it yourself | [Ran it](https://www.byoaik.com/tools/nextchat/) |
+| [NextChat](https://nextchat.club/) | Light and fast, self-hostable AI chat UI where you bring your own provider keys. | Your browser | Direct, if you run it yourself | [Ran it](https://www.byoaik.com/tools/nextchat/) |
 | [Open WebUI](https://openwebui.com/)<br><sub>own licence</sub> | Feature-rich, self-hosted web UI for LLMs with full bring-your-own-key support across OpenAI, Ollama, and any OpenAI-compatible provider. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/open-webui/) |
 | [Pal Chat](https://apps.apple.com/app/id6447545085)<br><sub>closed source, paid plans</sub> | iPhone and iPad chat app that runs on your own OpenAI, Anthropic, Gemini, Groq or OpenRouter key. | Not stated | Not stated | [Vendor says](https://www.byoaik.com/tools/pal-chat/) |
 | [RikkaHub](https://rikka-ai.com) | An Android chat app where you add your own LLM providers with a custom URL and API key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/rikkahub/) |
@@ -76,7 +76,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [aicommits](https://github.com/Nutlope/aicommits) | CLI that writes git commit messages with your own API key, a local model or a subscription login. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/aicommits/) |
 | [Aider](https://aider.chat/) | AI pair programming in your terminal, editing code in your local git repo. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/aider/) |
 | [avante.nvim](https://github.com/avante-corp/avante.nvim) | Use your Neovim like Cursor AI IDE, with diff-reviewed AI code edits. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/avante-nvim/) |
-| [bolt.diy](https://stackblitz-labs.github.io/bolt.diy/) | Open-source in-browser full-stack app builder that runs on any LLM you wire up with your own key. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/bolt-diy/) |
+| [bolt.diy](https://stackblitz-labs.github.io/bolt.diy/) | Open-source in-browser full-stack app builder that runs on any LLM you wire up with your own key. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/bolt-diy/) |
 | [Claude Code](https://code.claude.com/docs/en/overview)<br><sub>closed source</sub> | Anthropic's coding agent for the terminal, which runs on your own Anthropic API key or your cloud account. | Your device | Direct | [Ran it](https://www.byoaik.com/tools/claude-code/) |
 | [Cline](https://cline.bot/) | Open-source autonomous coding agent for VS Code, JetBrains, and CLI with bring-your-own-key model support. | Your device | Direct | [Ran it](https://www.byoaik.com/tools/cline/) |
 | [Code Puppy](https://github.com/mpfaffenberger/code_puppy) | Terminal coding agent built on Pydantic AI that runs on your own provider API keys. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/code-puppy/) |
@@ -173,7 +173,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [dassi](https://dassi.ai)<br><sub>closed source, subscription</sub> | Chrome side-panel agent that carries out web tasks in the accounts you are signed into, on your own model key or included credits. | Your browser | Direct | [Vendor says](https://www.byoaik.com/tools/dassi/) |
 | [FluentRead](https://read.thinkstu.com/) | A browser extension for bilingual page translation that can use your own AI provider or a local model. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/fluentread/) |
 | [HARPA AI](https://harpa.ai)<br><sub>closed source, paid plans</sub> | Browser automation and chat extension. Prompts on your own key go direct, but the key itself is stored on the vendor's servers. | **With the vendor**, encrypted | Direct | [Vendor says](https://www.byoaik.com/tools/harpa-ai/) |
-| [Immersive Translate](https://immersivetranslate.com)<br><sub>closed source, paid plans</sub> | Bilingual web page translation extension that can use your own OpenAI, Gemini, DeepSeek or other key. | Not stated | Direct | [Vendor says](https://www.byoaik.com/tools/immersive-translate/) |
+| [Immersive Translate](https://immersivetranslate.com)<br><sub>closed source, paid plans</sub> | Bilingual web page translation extension that can use your own OpenAI, Gemini, DeepSeek or other key. | Your browser | Direct | [Vendor says](https://www.byoaik.com/tools/immersive-translate/) |
 | [Nanobrowser](https://www.nanobrowser.ai/) | Open-source Chrome extension running multi-agent AI web automation with your own LLM keys. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/nanobrowser/) |
 | [Page Assist](https://docs.pageassist.xyz/) | Open-source browser extension giving a sidebar and web UI for local and cloud AI models via your own keys. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/page-assist/) |
 | [Read Frog](https://readfrog.app/) | Open-source AI browser extension for immersive bilingual translation and language learning. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/read-frog/) |
@@ -228,7 +228,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [manga-image-translator](https://github.com/zyddnys/manga-image-translator) | One-click OCR and translation of text baked into manga, comics, and images, with your own LLM/MT provider keys. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/manga-image-translator/) |
 | [Meetily](https://meetily.ai/)<br><sub>paid plans</sub> | Privacy-first, self-hosted AI meeting notetaker with local transcription and BYOK summaries. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/meetily/) |
 | [NarratoAI](https://www.narratoai.cn) | Generates narrated, edited videos from source footage using an OpenAI-compatible model with your own key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/narratoai/) |
-| [Next AI Draw.io](https://next-ai-drawio.jiang.jp/) | Draw and edit draw.io diagrams by chatting, with your own key. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/next-ai-draw-io/) |
+| [Next AI Draw.io](https://next-ai-drawio.jiang.jp/) | Draw and edit draw.io diagrams by chatting, with your own key. | Your browser | Direct, if you run it yourself | [Read the code](https://www.byoaik.com/tools/next-ai-draw-io/) |
 | [NextAI Translator](https://github.com/nextai-translator/nextai-translator) | Open-source browser-extension and desktop translator (successor to OpenAI Translator) that translates, polishes, and summarizes text using your own provider API keys. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/nextai-translator/) |
 | [PowerToys Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) | Microsoft's free Windows utility transforms clipboard text with AI, on the OpenAI, Azure, Gemini, Mistral or Ollama key you configure. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/powertoys-advanced-paste/) |
 | [PPTAgent](https://github.com/icip-cas/PPTAgent) | A slide generation agent skill that uses an OpenAI-compatible model with your own key. | Settings file | Direct | [Its docs](https://www.byoaik.com/tools/pptagent/) |
@@ -337,11 +337,11 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 
 | Tool | What it does | Key kept | Requests | How we know |
 |---|---|---|---|---|
-| [ComfyUI-Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot) | ComfyUI assistant node that builds workflows with your own API key, base URL or a local LM Studio model. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/comfyui-copilot/) |
+| [ComfyUI-Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot) | ComfyUI assistant node that builds workflows with your own API key, base URL or a local LM Studio model. | Your browser | **Through the vendor** | [Read the code](https://www.byoaik.com/tools/comfyui-copilot/) |
 | [Huobao Drama](https://github.com/chatfire-AI/huobao-drama)<br><sub>own licence</sub> | Short drama video generator where text, image and video model keys are set in its own settings page. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/huobao-drama/) |
 | [InvokeAI](https://invoke.ai/) | Open-source Stable Diffusion creative studio with BYOK cloud image models. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/invokeai/) |
 | [Logo Creator](https://www.logo-creator.io/)<br><sub>own licence</sub> | A logo generator that you run yourself with your own Together AI key. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/logo-creator/) |
-| [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) | Self-hosted image and video studio where the key sits in your browser and local models need no key at all. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/open-generative-ai/) |
+| [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) | Self-hosted image and video studio where the key sits in your browser and local models need no key at all. | Your browser | Direct, if you run it yourself | [Ran it](https://www.byoaik.com/tools/open-generative-ai/) |
 | [OpenMontage](https://www.openmontage.video/) | Open-source video production system that your coding agent drives, using the media service keys you add. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/openmontage/) |
 | [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Turns a topic into a finished short video, with the LLM and media models set to your own API keys or Ollama. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/pixelle-video/) |
 
@@ -352,12 +352,12 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | Tool | What it does | Key kept | Requests | How we know |
 |---|---|---|---|---|
 | [Anki AI Utils](https://github.com/thiswillbeyourgithub/AnkiAIUtils) | Improves the Anki flashcards you keep failing with AI explanations, mnemonics and images, on your own key. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/anki-ai-utils/) |
-| [ChatTutor](https://github.com/HugeCatLab/ChatTutor) | Self-hosted visual AI tutor with a whiteboard and mind maps, running on your own OpenAI, Anthropic or DeepSeek key. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/chattutor/) |
+| [ChatTutor](https://github.com/HugeCatLab/ChatTutor) | Self-hosted visual AI tutor with a whiteboard and mind maps, running on your own OpenAI, Anthropic or DeepSeek key. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/chattutor/) |
 | [DeepTutor](https://deeptutor.info) | Self-hosted personal tutoring agent over your own documents. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/deeptutor/) |
 | [Jupyter AI](https://jupyter-ai.readthedocs.io/) | Generative AI inside JupyterLab, the notebook most teaching and research actually happens in. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/jupyter-ai/) |
 | [LearnHouse](https://learnhouse.app/) | Self-hosted learning platform with AI woven through courses, assignments and auto-grading. | Your own setup | Direct | [Its docs](https://www.byoaik.com/tools/learnhouse/) |
 | [Open TutorAI](https://github.com/Open-TutorAi/open-tutor-ai-CE) | Self-hosted tutoring platform that connects to Ollama or any OpenAI-compatible endpoint you point it at. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/open-tutorai/) |
-| [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Multi-agent AI classroom from Tsinghua that turns a topic into a course, on providers you configure. | Your own setup | Direct | [Its docs](https://www.byoaik.com/tools/openmaic/) |
+| [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Multi-agent AI classroom from Tsinghua that turns a topic into a course, on providers you configure. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/openmaic/) |
 | [OpenTutor](https://github.com/zijinz456/OpenTutor) | Block-based adaptive learning workspace that turns your own course material into notes, quizzes and flashcards on your own key. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/opentutor/) |
 
 <sub>[Back to contents](#contents)</sub>
@@ -383,7 +383,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Agentful](https://www.agentful.dev)<br><sub>closed source, paid plans</sub> | Builds web apps from a brief. In the browser your provider key is stored with the vendor; the command-line tool can keep it in a local file. | **With the vendor**, encrypted | **Through the vendor** | [Vendor says](https://www.byoaik.com/tools/agentful/) |
 | [Budibase](https://budibase.com) | Self-hosted low-code platform for internal tools and AI agents, connected to your own provider key. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/budibase/) |
 | [Dyad](https://dyad.sh)<br><sub>own licence</sub> | Local open-source AI app builder: an alternative to hosted builders that runs on your machine and your own keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/dyad/) |
-| [Fragments by E2B](https://fragments.e2b.dev) | A Next.js template for AI-generated apps that runs on LLM provider keys you set in a .env file. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/fragments-by-e2b/) |
+| [Fragments by E2B](https://fragments.e2b.dev) | A Next.js template for AI-generated apps that runs on LLM provider keys you set in a .env file. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/fragments-by-e2b/) |
 | [LlamaCoder](https://llamacoder.together.ai/) | Open v0 alternative that builds a React app from a prompt, on a key you provide. | Your own setup | Direct | [Its docs](https://www.byoaik.com/tools/llamacoder/) |
 | [Napkins](https://www.napkins.dev/) | Turns a wireframe or screenshot into a working app, running on your own key. | Your own setup | Direct | [Its docs](https://www.byoaik.com/tools/napkins/) |
 | [Onlook](https://onlook.com) | Open-source visual builder for Next.js apps; self-host it and all AI calls bill to your own OpenRouter key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/onlook/) |
@@ -473,7 +473,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | Tool | What it does | Key kept | Requests | How we know |
 |---|---|---|---|---|
 | [Braintrust](https://www.braintrust.dev)<br><sub>closed source, paid plans</sub> | Evaluation and observability platform for AI apps. Your provider keys are stored with the vendor and used through its gateway. | **With the vendor**, encrypted | **Through the vendor** | [Vendor says](https://www.byoaik.com/tools/braintrust/) |
-| [ChainForge](https://chainforge.ai) | Visual prompt-engineering environment for comparing prompts across models, with keys you enter or load locally. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/chainforge/) |
+| [ChainForge](https://chainforge.ai) | Visual prompt-engineering environment for comparing prompts across models, with keys you enter or load locally. | Your device | Direct, if you run it yourself | [Read the code](https://www.byoaik.com/tools/chainforge/) |
 | [DeepEval](https://github.com/confident-ai/deepeval) | Pytest-style evaluation for LLM apps, with judge models running on your own key or locally. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/deepeval/) |
 | [DSPy](https://dspy.ai) | Stanford framework for programming prompts rather than hand-tuning them, against any model on your own key. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/dspy/) |
 | [Guidance](https://github.com/guidance-ai/guidance) | Constrained prompt-programming library for steering model output structure, authenticated with your own key. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/guidance/) |
@@ -594,6 +594,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 20 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 22 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
