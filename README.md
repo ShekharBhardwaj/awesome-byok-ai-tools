@@ -155,6 +155,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Open Cowork](https://opencoworkai.github.io/open-cowork/) | One-click desktop agent app for Windows and macOS, keys supplied by you. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/open-cowork/) |
 | [OpenClaw](https://openclaw.ai/) | Personal assistant running on your own hardware, reaching you through the chat apps you already use. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/openclaw/) |
 | [Operit AI](https://operit.app) | An Android AI agent app that connects to your own provider key or local Ollama and LM Studio servers. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/operit-ai/) |
+| [Orkas](https://orkas.ai)<br><sub>paid plans</sub> | Desktop app where a lead AI agent splits your work among specialist agents, on your own provider keys or a local model. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/orkas/) |
 | [Osaurus](https://osaurus.ai) | macOS agent app that runs local models or connects to cloud providers with your own keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/osaurus/) |
 | [PyGPT](https://pygpt.net/) | Desktop assistant for Windows, macOS and Linux that states plainly it runs on your own API key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/pygpt/) |
 | [Screenpipe](https://screenpipe.com/?utm_source=byoaik&utm_medium=directory&utm_campaign=evergreen)<br><sub>own licence, subscription</sub> | Records your screen and audio continuously on your own machine, and can run the AI locally too. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/screenpipe/) |
@@ -594,6 +595,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 22 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 23 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
