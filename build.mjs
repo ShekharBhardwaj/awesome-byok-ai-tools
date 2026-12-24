@@ -88,7 +88,8 @@ const SENT = {
 const howWeKnow = (t) => {
   if (t.verification === "RUNTIME_VERIFIED") return "Ran it";
   if (t.verification === "SOURCE_VERIFIED") return "Read the code";
-  if (t.vendor_stated_rating) return "Vendor says";
+  // The field was called vendor_stated_rating until 24 December 2026.
+  if (t.vendor_answers_key_questions || t.vendor_stated_rating) return "Vendor says";
   if (t.verification === "DOCS_VERIFIED") return "Its docs";
   return "Not confirmed";
 };
