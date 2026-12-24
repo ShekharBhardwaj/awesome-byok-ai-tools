@@ -47,7 +47,7 @@ To add a tool, use the [form on BYOAIK](https://www.byoaik.com/submit/). If an e
 Each group is in alphabetical order. A tool belongs here if:
 
 - it runs on your own API key;
-- it is looked after: its repository is not archived and has had a commit in the past year;
+- it is looked after: its makers have not ended it, its repository is not archived, and it has had a commit in the past year;
 - BYOAIK has no security warning on it.
 
 ## The data

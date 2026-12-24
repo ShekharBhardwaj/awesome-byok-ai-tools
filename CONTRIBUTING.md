@@ -9,7 +9,7 @@ Use the [form on BYOAIK](https://www.byoaik.com/submit/). It asks for an email a
 A tool belongs here if:
 
 - it runs on your own API key;
-- it is looked after: its repository is not archived and has had a commit in the past year;
+- it is looked after: its makers have not ended it, its repository is not archived, and it has had a commit in the past year;
 - BYOAIK has no security warning on it.
 
 Closed source tools are welcome. Their entries rest on what the vendor says, and the list shows that.

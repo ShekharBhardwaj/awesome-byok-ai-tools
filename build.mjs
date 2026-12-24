@@ -38,7 +38,7 @@ const LEFT_OUT = new Set([
   // Tools that need no key at all leave by themselves, through needs_no_key.
   "llama-swap",
   // These work through another program, which holds the key.
-  "claudecode-nvim", "opencode-nvim", "wrenai",
+  "claudecode-nvim", "opencode-nvim", "wrenai", "onlook", "pptagent",
   // Its website was switched off when we looked on 18, 19 and 20 December 2026.
   "monet",
 ]);
@@ -46,6 +46,7 @@ const LEFT_OUT = new Set([
 const belongs = (t) =>
   !t.needs_no_key &&
   !t.archived &&
+  !t.no_longer_maintained &&
   !LEFT_OUT.has(t.slug) &&
   !(t.evidence || []).some((e) => e.claim === "security_notice") &&
   (!t.last_commit || Date.now() - Date.parse(t.last_commit) < 365 * DAY);
