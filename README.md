@@ -170,6 +170,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Osaurus](https://osaurus.ai) | macOS agent app that runs local models or connects to cloud providers with your own keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/osaurus/) |
 | [PyGPT](https://pygpt.net/) | Desktop assistant for Windows, macOS and Linux that states plainly it runs on your own API key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/pygpt/) |
 | [Screenpipe](https://screenpipe.com/?utm_source=byoaik&utm_medium=directory&utm_campaign=evergreen)<br><sub>own licence, subscription</sub> | Records your screen and audio continuously on your own machine, and can run the AI locally too. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/screenpipe/) |
+| [SideNote Pro](https://sidenotepro.com)<br><sub>closed source, one-time price</sub> | Windows AI sidebar for your documents, screenshots and selected text, on your own key or a local model. | Your device | Direct | [Vendor says](https://www.byoaik.com/tools/sidenote-pro/) |
 | [Witsy](https://github.com/Kochava-Studios/witsy) | BYOK desktop AI assistant and universal MCP client spanning chat, image, video, voice, and search. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/witsy/) |
 | [xiaogpt](https://github.com/yihong0618/xiaogpt) | A tool that connects Xiaomi AI speakers to a language model using your own API key or Ollama. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/xiaogpt/) |
 
@@ -254,7 +255,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Readest](https://readest.com/) | Cross-platform open-source EPUB/PDF reader with built-in translation and BYOK AI reading tools. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/readest/) |
 | [Triplo AI](https://triplo.ai)<br><sub>closed source, subscription</sub> | Hotkey AI assistant that works inside any desktop or mobile app, using included models, your own API key, or local models. | Your device | Direct | [Vendor says](https://www.byoaik.com/tools/triplo-ai/) |
 | [ViMax](https://github.com/HKUDS/ViMax) | A command line agent that turns ideas, scripts or novels into multi-shot videos using model keys you configure. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/vimax/) |
-| [Zero (Mail0)](https://0.email) | Open-source AI email client whose writing and triage features run on the OpenAI key in your own deployment. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/zero-mail0/) |
+| [Zero (Mail0)](https://0.email) | Open-source AI email client whose writing and triage features run on the OpenRouter key in your own deployment. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/zero-mail0/) |
 
 <sub>[Back to contents](#contents)</sub>
 
@@ -372,6 +373,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 
 | Tool | What it does | Key kept | Requests | How we know |
 |---|---|---|---|---|
+| [Adun](https://adun.dev)<br><sub>closed source, subscription</sub> | AI tutor on the web and desktop that plans lessons around your goal, on your own Anthropic key or a local model. | **With the vendor**, encrypted | **Through the vendor** | [Vendor says](https://www.byoaik.com/tools/adun/) |
 | [Anki AI Utils](https://github.com/thiswillbeyourgithub/AnkiAIUtils) | Improves the Anki flashcards you keep failing with AI explanations, mnemonics and images, on your own key. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/anki-ai-utils/) |
 | [ChatTutor](https://github.com/HugeCatLab/ChatTutor) | Self-hosted visual AI tutor with a whiteboard and mind maps, running on your own OpenAI, Anthropic or DeepSeek key. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/chattutor/) |
 | [DeepTutor](https://deeptutor.info) | Self-hosted personal tutoring agent over your own documents. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/deeptutor/) |
@@ -624,6 +626,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 24 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 25 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
