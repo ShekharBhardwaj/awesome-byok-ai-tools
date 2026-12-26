@@ -1,6 +1,6 @@
 # Awesome BYOK AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**AI apps and tools that run on your own API key.**
+**409 AI apps and tools that run on your own API key.** Public code is checked again every night.
 
 BYOK means "bring your own key". You connect your own key from OpenAI, Anthropic, Google, OpenRouter or another provider, and you pay that provider for what you use, often instead of one more AI subscription.
 
@@ -626,6 +626,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 25 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 26 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
