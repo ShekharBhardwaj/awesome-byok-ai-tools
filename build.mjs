@@ -132,6 +132,7 @@ const contents = sections.map((s) => {
 
 const updated = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const readme = fs.readFileSync("README.template.md", "utf8")
+  .replace("{{count}}", () => String(listed.length))
   .replace("{{contents}}", () => contents)
   .replace("{{tables}}", () => tables)
   .replace("{{updated}}", () => updated);

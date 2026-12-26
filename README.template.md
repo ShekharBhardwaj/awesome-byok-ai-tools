@@ -1,6 +1,6 @@
 # Awesome BYOK AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**AI apps and tools that run on your own API key.**
+**{{count}} AI apps and tools that run on your own API key.** Public code is checked again every night.
 
 BYOK means "bring your own key". You connect your own key from OpenAI, Anthropic, Google, OpenRouter or another provider, and you pay that provider for what you use, often instead of one more AI subscription.
 
