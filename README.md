@@ -1,6 +1,6 @@
 # Awesome BYOK AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**409 AI apps and tools that run on your own API key.** Public code is checked again every night.
+**412 AI apps and tools that run on your own API key.** Public code is checked again every night.
 
 BYOK means "bring your own key". You connect your own key from OpenAI, Anthropic, Google, OpenRouter or another provider, and you pay that provider for what you use, often instead of one more AI subscription.
 
@@ -12,7 +12,7 @@ Giving an app your key takes some trust. So for every tool, this list says where
 
 - [Chat apps](#chat-apps): Open WebUI, NextChat, LobeChat
 - [Coding assistants](#coding-assistants): OpenCode, OpenAI Codex CLI, Gemini CLI
-- [Editor plugins](#editor-plugins): Copilot for Xcode, ProxyAI, minuet-ai.nvim
+- [Editor plugins](#editor-plugins): Copilot for Xcode, agent-shell, ProxyAI
 - [Desktop assistants](#desktop-assistants): OpenClaw, Cherry Studio, Jan
 - [Browser extensions](#browser-extensions): Nanobrowser, FluentRead, ChatGPT Box
 - [Writing](#writing): AFFiNE, AppFlowy AI, SiYuan
@@ -28,7 +28,7 @@ Giving an app your key takes some trust. So for every tool, this list says where
 - [Automation](#automation): n8n, MoneyPrinterTurbo, Browser Use
 - [Agent frameworks](#agent-frameworks): Hermes Agent, AutoGPT, Dify
 - [Prompts and evaluation](#prompts-and-evaluation): DSPy, promptfoo, Opik
-- [Developer tools and gateways](#developer-tools-and-gateways): CC Switch, Pi, Headroom
+- [Developer tools and gateways](#developer-tools-and-gateways): CC Switch, Pi, Strix
 - [Self-hosted platforms](#self-hosted-platforms): LiteLLM, New API, xiaozhi-esp32-server
 - [Team and company tools](#team-and-company-tools): Twenty CRM, Metabase, Chatwoot
 
@@ -52,6 +52,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | Tool | What it does | Key kept | Requests | How we know |
 |---|---|---|---|---|
 | [Airi](https://airi.moeru.ai/) | Self-hosted, you-owned AI companion with a VRM/Live2D avatar and real-time voice chat. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/airi/) |
+| [BayesChat](https://bayeschat.xyz/)<br><sub>closed source, paid plans</sub> | AI chat app for iPhone and iPad that runs on your own key or on a model server of your own. | Your device | Direct | [Vendor says](https://www.byoaik.com/tools/bayeschat/) |
 | [Besidka](https://besidka.com) | Open-source AI chat for seven providers on your own keys. Use the maker's free copy or run it on Cloudflare. | Your own setup, encrypted | Direct, if you run it yourself | [Read the code](https://www.byoaik.com/tools/besidka/) |
 | [big-AGI](https://big-agi.com) | Multi-model AI workspace with Beam multi-model chat, personas, image and voice, on your own keys. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/big-agi/) |
 | [chatgpt_telegram_bot (father-bot)](https://github.com/father-bot/chatgpt_telegram_bot) | A Telegram bot you host that talks to OpenAI or OpenRouter models using your own API keys. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/chatgpt-telegram-bot-father-bot/) |
@@ -66,7 +67,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Open WebUI](https://openwebui.com/)<br><sub>own licence</sub> | Feature-rich, self-hosted web UI for LLMs with full bring-your-own-key support across OpenAI, Ollama, and any OpenAI-compatible provider. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/open-webui/) |
 | [OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) | Free AI chat app for iPhone, iPad and Mac that connects to your own AI server or runs a model on the device. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/openclient/) |
 | [Oriveo Community Edition](https://oriveoai.com) | Open-source AI chat app you run yourself, for web, iPhone and Android, with your own keys for 15 providers. | Your browser | Direct, if you run it yourself | [Read the code](https://www.byoaik.com/tools/oriveo/) |
-| [Pal Chat](https://apps.apple.com/app/id6447545085)<br><sub>closed source, paid plans</sub> | iPhone and iPad chat app that runs on your own OpenAI, Anthropic, Gemini, Groq or OpenRouter key. | Not stated | Not stated | [Vendor says](https://www.byoaik.com/tools/pal-chat/) |
+| [Pal Chat](https://apps.apple.com/app/id6447545085)<br><sub>closed source, paid plans</sub> | iPhone and iPad chat app that runs on your own OpenAI, Anthropic, Gemini, Groq or OpenRouter key. | Not stated | Direct | [Vendor says](https://www.byoaik.com/tools/pal-chat/) |
 | [RikkaHub](https://rikka-ai.com) | An Android chat app where you add your own LLM providers with a custom URL and API key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/rikkahub/) |
 | [SillyTavern](https://sillytavern.app/) | Open-source self-hosted LLM frontend for power users and roleplay, BYOK to many backends. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/sillytavern/) |
 | [TypingMind](https://www.typingmind.com/)<br><sub>closed source, one-time price</sub> | One-time-purchase power-user chat UI that wraps your own LLM provider keys. | Your browser | Direct | [Vendor says](https://www.byoaik.com/tools/typingmind/) |
@@ -127,6 +128,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 
 | Tool | What it does | Key kept | Requests | How we know |
 |---|---|---|---|---|
+| [agent-shell](https://github.com/xenodium/agent-shell) | Emacs interface for Claude Code, Codex, Gemini CLI and other AI agents, on your own API key, your plan or a local model. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/agent-shell/) |
 | [chatgpt-shell](https://github.com/xenodium/chatgpt-shell) | Emacs shell for OpenAI, Anthropic, Ollama and more, with keys read by your own function. Superseded by its maker's agent-shell. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/chatgpt-shell/) |
 | [CodeGPT](https://www.codegpt.co)<br><sub>closed source, paid plans</sub> | AI coding assistant for VS Code and JetBrains editors that runs on your own provider keys or a local model. | Your device | Direct | [Vendor says](https://www.byoaik.com/tools/codegpt/) |
 | [Copilot for Xcode](https://github.com/intitni/CopilotForXcode) | Community Xcode extension adding chat and suggestions, with the ChatGPT path running on your own OpenAI key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/copilot-for-xcode/) |
@@ -579,6 +581,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 |---|---|---|---|---|
 | [AIGCPanel](https://aigcpanel.com/?utm_source=github) | A desktop digital human studio that runs local models or switches to your own API. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/aigcpanel/) |
 | [Bifrost](https://github.com/maximhq/bifrost) | Self-hosted AI gateway with governance and MCP support, sitting in front of the keys you own. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/bifrost/) |
+| [Ficelle](https://ficelle.ai/)<br><sub>own licence, paid plans</sub> | Local router that puts free AI models from several providers behind one address on your computer, on your own keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/ficelle/) |
 | [LiteLLM](https://www.litellm.ai/) | One OpenAI-compatible endpoint in front of a hundred providers, running on keys you hold. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/litellm/) |
 | [New API](https://www.newapi.ai) | Self-hosted LLM gateway that fronts your upstream keys with one API. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/new-api/) |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | A backend server for ESP32 voice devices that connects to the language models you configure. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/xiaozhi-esp32-server/) |
@@ -626,6 +629,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 26 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 28 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
