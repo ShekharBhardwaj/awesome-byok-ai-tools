@@ -1,6 +1,6 @@
 # Awesome BYOK AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**412 AI apps and tools that run on your own API key.** Public code is checked again every night.
+**413 AI apps and tools that run on your own API key.** Public code is checked again every night.
 
 BYOK means "bring your own key". You connect your own key from OpenAI, Anthropic, Google, OpenRouter or another provider, and you pay that provider for what you use, often instead of one more AI subscription.
 
@@ -14,7 +14,7 @@ Giving an app your key takes some trust. So for every tool, this list says where
 - [Coding assistants](#coding-assistants): OpenCode, OpenAI Codex CLI, Gemini CLI
 - [Editor plugins](#editor-plugins): Copilot for Xcode, agent-shell, ProxyAI
 - [Desktop assistants](#desktop-assistants): OpenClaw, Cherry Studio, Jan
-- [Browser extensions](#browser-extensions): Nanobrowser, FluentRead, ChatGPT Box
+- [Browser extensions](#browser-extensions): Nanobrowser, FluentRead, Read Frog
 - [Writing](#writing): AFFiNE, AppFlowy AI, SiYuan
 - [Productivity](#productivity): PowerToys Advanced Paste, Next AI Draw.io, Meetily
 - [Voice and transcription](#voice-and-transcription): Handy, Buzz, pyVideoTrans
@@ -156,6 +156,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Cherry Studio](https://www.cherry-ai.com/) | All-in-one desktop AI client where you plug in your own provider keys for chat, agents, and 300+ assistants. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/cherry-studio/) |
 | [Conduit](https://conduitllm.com) | Desktop app for chat, agents, research and documents that runs on your own key for dozens of providers. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/conduit/) |
 | [DeepChat](https://deepchat.thinkinai.xyz/) | A desktop chat client for cloud model providers with your own keys, or local Ollama models. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/deepchat/) |
+| [dusk bot](https://dusk.bot)<br><sub>own licence, paid plans</sub> | Chat app for a team of AI bots with their own memory and computer, on your AI plan, your own key or a local model. | Your device | Direct, if you run it yourself | [Read the code](https://www.byoaik.com/tools/dusk-bot/) |
 | [Eigent](https://www.eigent.ai) | Open-source desktop app that runs a team of agents on your tasks, with your own or local models. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/eigent/) |
 | [Jan](https://jan.ai/) | Open-source local-first desktop AI assistant that runs models offline or via your own cloud provider keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/jan/) |
 | [LobsterAI](https://lobsterai.youdao.com) | Desktop AI agent for office and browser tasks that accepts your own API keys or local models. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/lobsterai/) |
@@ -302,7 +303,6 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Deep Research](https://github.com/u14app/deep-research) | Deep research app you run yourself that writes long reports with any LLM. Your key stays in your browser or in your own setup. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/deep-research/) |
 | [DeepSearcher](https://zilliztech.github.io/deep-searcher/) | A Python library for deep research over private data that uses an LLM provider you configure. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/deepsearcher/) |
 | [GPT Researcher](https://gptr.dev) | Autonomous agent that runs deep multi-source web research and writes cited reports using your own LLM provider. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/gpt-researcher/) |
-| [Jina DeepResearch](https://search.jina.ai) | Search and reading agent that iterates until it finds an answer, using your Gemini or OpenAI key or a local LLM. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/jina-deepresearch/) |
 | [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) | Local-first agentic deep-research assistant that produces cited reports across web, academic, and private sources. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/local-deep-research/) |
 | [Morphic](https://github.com/miurla/morphic) | Open-source AI answer engine with a generative UI, bring your own provider key. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/morphic/) |
 | [Open Notebook](https://www.open-notebook.ai/) | Open-source, privacy-first NotebookLM alternative that chats with your sources and generates multi-speaker AI podcasts. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/open-notebook/) |
@@ -455,6 +455,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 |---|---|---|---|---|
 | [Agent Zero](https://agent-zero.ai) | Self-hosted, Docker-sandboxed autonomous agent framework that writes and runs its own code using your provider keys. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/agent-zero/) |
 | [AgenticSeek](http://agenticseek.tech) | Autonomous agent that browses, codes and plans, built to run fully on local models. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/agenticseek/) |
+| [Agentivity](https://www.agentivity.io/)<br><sub>own licence, paid plans</sub> | No-code builder for AI agents, teams of agents and workflows, free on your own server or hosted, with your own AI key. | Your own setup | Direct, if you run it yourself | [Read the code](https://www.byoaik.com/tools/agentivity/) |
 | [Agno](https://agno.com/) | High-performance agent framework, with a telemetry default it documents and one env var to disable. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/agno/) |
 | [AI Town](https://convex.dev/ai-town) | A starter kit for a virtual town of AI characters that runs on Ollama or a cloud LLM key you provide. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/ai-town/) |
 | [assistant-ui](https://www.assistant-ui.com) | TypeScript/React component library for building production AI chat UIs wired to your own provider keys and backend. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/assistant-ui/) |
@@ -629,6 +630,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 28 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 29 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
