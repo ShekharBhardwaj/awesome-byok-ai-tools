@@ -1,6 +1,6 @@
 # Awesome BYOK AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**413 AI apps and tools that run on your own API key.** Public code is checked again every night.
+**415 AI apps and tools that run on your own API key.** Public code is checked again every night.
 
 BYOK means "bring your own key". You connect your own key from OpenAI, Anthropic, Google, OpenRouter or another provider, and you pay that provider for what you use, often instead of one more AI subscription.
 
@@ -139,6 +139,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [OpenAI Completion (Sublime Text)](https://github.com/yaroslavyaroslav/OpenAI-sublime-text) | Sublime Text AI assistant where you paste your own OpenAI, Anthropic or Gemini key, or point it at local Ollama. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/openai-completion-sublime-text/) |
 | [parrot.nvim](https://github.com/frankroeder/parrot.nvim) | Provider-agnostic Neovim chat and rewriting, with the key read from your environment or from a command you choose. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/parrot-nvim/) |
 | [ProxyAI](https://www.tryproxy.io/) | Open-source JetBrains coding assistant, formerly CodeGPT, that runs on the provider key you paste into settings. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/proxyai/) |
+| [Real Memory AI Agent](https://reallexi.io/projects/real-memory-ai-agent/)<br><sub>closed source, free</sub> | AI coding agent for VS Code, with browser and terminal versions, on your own key or a local model. | Your device | Direct | [Vendor says](https://www.byoaik.com/tools/real-memory-ai-agent/) |
 | [vim-ai](https://github.com/madox2/vim-ai) | Vim and Neovim completion and editing driven by a key you keep in a file you control. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/vim-ai/) |
 
 <sub>[Back to contents](#contents)</sub>
@@ -303,6 +304,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Deep Research](https://github.com/u14app/deep-research) | Deep research app you run yourself that writes long reports with any LLM. Your key stays in your browser or in your own setup. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/deep-research/) |
 | [DeepSearcher](https://zilliztech.github.io/deep-searcher/) | A Python library for deep research over private data that uses an LLM provider you configure. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/deepsearcher/) |
 | [GPT Researcher](https://gptr.dev) | Autonomous agent that runs deep multi-source web research and writes cited reports using your own LLM provider. | Settings file | Direct | [Ran it](https://www.byoaik.com/tools/gpt-researcher/) |
+| [Insitu](https://fengfuwan.com/en/products/insitu/)<br><sub>paid plans</sub> | Desktop reader that sets a Chinese translation beside each page of an English PDF, on your own key or a local model. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/insitu/) |
 | [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) | Local-first agentic deep-research assistant that produces cited reports across web, academic, and private sources. | Settings file | Direct | [Read the code](https://www.byoaik.com/tools/local-deep-research/) |
 | [Morphic](https://github.com/miurla/morphic) | Open-source AI answer engine with a generative UI, bring your own provider key. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/morphic/) |
 | [Open Notebook](https://www.open-notebook.ai/) | Open-source, privacy-first NotebookLM alternative that chats with your sources and generates multi-speaker AI podcasts. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/open-notebook/) |
@@ -630,6 +632,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 29 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 30 December 2026.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
