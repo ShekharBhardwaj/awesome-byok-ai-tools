@@ -308,7 +308,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Deep Research](https://github.com/u14app/deep-research) | Deep research app you run yourself that writes long reports with any LLM. Your key stays in your browser or in your own setup. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/deep-research/) |
 | [DeepSearcher](https://zilliztech.github.io/deep-searcher/) | A Python library for deep research over private data that uses an LLM provider you configure. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/deepsearcher/) |
 | [GPT Researcher](https://gptr.dev) | Autonomous agent that runs deep multi-source web research and writes cited reports using your own LLM provider. | On your own machine, in an environment variable | Direct | [Ran it](https://www.byoaik.com/tools/gpt-researcher/) |
-| [Insitu](https://fengfuwan.com/en/products/insitu/)<br><sub>paid plans</sub> | Desktop reader that sets a Chinese translation beside each page of an English PDF, on your own key or a local model. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/insitu/) |
+| [Insitu](https://fengfuwan.com/en/products/insitu/)<br><sub>paid plans</sub> | Desktop reader that sets a Simplified Chinese translation beside each page of an English PDF, on your own key or a local model. | Your device | Direct | [Ran it](https://www.byoaik.com/tools/insitu/) |
 | [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) | Local-first agentic deep-research assistant that produces cited reports across web, academic, and private sources. | On your own machine, in an environment variable | Direct | [Read the code](https://www.byoaik.com/tools/local-deep-research/) |
 | [Morphic](https://github.com/miurla/morphic) | Open-source AI answer engine with a generative UI, bring your own provider key. | Your own setup | Direct | [Read the code](https://www.byoaik.com/tools/morphic/) |
 | [Open Notebook](https://www.open-notebook.ai/) | Open-source, privacy-first NotebookLM alternative that chats with your sources and generates multi-speaker AI podcasts. | Your own setup | Direct | [Ran it](https://www.byoaik.com/tools/open-notebook/) |
@@ -636,6 +636,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 31 December 2026.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 1 January 2027.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
