@@ -1,6 +1,6 @@
 # Awesome BYOK AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**419 AI apps and tools that run on your own API key.** Public code is checked again every night.
+**423 AI apps and tools that run on your own API key.** Public code is checked again every night.
 
 BYOK means "bring your own key". You connect your own key from OpenAI, Anthropic, Google, OpenRouter or another provider, and you pay that provider for what you use, often instead of one more AI subscription.
 
@@ -84,6 +84,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [avante.nvim](https://github.com/avante-corp/avante.nvim) | Use your Neovim like Cursor AI IDE, with diff-reviewed AI code edits. | On your own machine, in an environment variable | Direct | [Read the code](https://www.byoaik.com/tools/avante-nvim/) |
 | [bolt.diy](https://stackblitz-labs.github.io/bolt.diy/) | Open-source in-browser full-stack app builder that runs on any LLM you wire up with your own key. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/bolt-diy/) |
 | [Brood Agent](https://broodagent.com) | Group of coding agents for the Mac and Linux terminal that work together, on your own keys, a plan or a local model. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/brood-agent/) |
+| [Capy](https://capy.ai)<br><sub>closed source, paid plans</sub> | Coding agent that works on your GitHub repositories in the cloud or on your computer, on your own API keys. | **With the vendor**, encrypted | **Through the vendor** | [Vendor says](https://www.byoaik.com/tools/capy/) |
 | [Claude Code](https://code.claude.com/docs/en/overview)<br><sub>closed source</sub> | Anthropic's coding agent for the terminal, which runs on your own Anthropic API key or your cloud account. | Your device | Direct | [Ran it](https://www.byoaik.com/tools/claude-code/) |
 | [Cline](https://cline.bot/) | Open-source autonomous coding agent for VS Code, JetBrains, and CLI with bring-your-own-key model support. | Your device | Direct | [Ran it](https://www.byoaik.com/tools/cline/) |
 | [Code Puppy](https://github.com/mpfaffenberger/code_puppy) | Terminal coding agent built on Pydantic AI that runs on your own provider API keys. | On your own machine, in an environment variable | Direct | [Read the code](https://www.byoaik.com/tools/code-puppy/) |
@@ -197,6 +198,7 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Nanobrowser](https://www.nanobrowser.ai/) | Open-source Chrome extension running multi-agent AI web automation with your own LLM keys. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/nanobrowser/) |
 | [OpenBUA](https://openbua.com) | Open-source Chrome agent that fills in forms and works through web pages on your own key. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/openbua/) |
 | [Page Assist](https://docs.pageassist.xyz/) | Open-source browser extension giving a sidebar and web UI for local and cloud AI models via your own keys. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/page-assist/) |
+| [Pie](https://www.pie.chat)<br><sub>closed source, paid plans</sub> | Browser side panel that reads pages, fills in forms and carries out web tasks, on your own API key or a subscription. | Your browser | Direct | [Vendor says](https://www.byoaik.com/tools/pie/) |
 | [Read Frog](https://readfrog.app/) | Open-source AI browser extension for immersive bilingual translation and language learning. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/read-frog/) |
 | [Summarize](https://github.com/steipete/summarize) | Point at any URL, YouTube, podcast, PDF, or file and get the gist, via Chrome/Firefox sidebar or CLI using your own model API key. | Your browser | Direct | [Ran it](https://www.byoaik.com/tools/summarize/) |
 | [WebBrain](https://github.com/webbrain-one/webbrain) | Chrome and Firefox browsing agent that can point at any OpenAI-compatible server, including yours. | Your browser | Direct | [Read the code](https://www.byoaik.com/tools/webbrain/) |
@@ -288,10 +290,12 @@ The names are the ones with the most GitHub stars. After the tables: [before you
 | [Subtitle Edit](https://www.nikse.dk/subtitleedit) | Mature open-source subtitle editor with Whisper transcription and BYOK LLM auto-translation. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/subtitle-edit/) |
 | [Superwhisper](https://superwhisper.com)<br><sub>closed source, paid plans</sub> | Dictation app for Mac, Windows and iPhone that can post-process text with your own provider key on its Pro plan. | Not stated | Direct | [Vendor says](https://www.byoaik.com/tools/superwhisper/) |
 | [Thunai Edge](https://www.thunai.ai/edge)<br><sub>closed source, paid plans</sub> | Desktop app for contact centres that records calls and screen activity locally, with offline, hybrid or own-key cloud models. | Not stated | Not stated | [Vendor says](https://www.byoaik.com/tools/thunai-edge/) |
+| [Tironian Notes](https://tironian.sheremetov.com/?utm_source=byoaik&utm_medium=referral)<br><sub>closed source, free</sub> | Free Mac app that records calls without a bot and transcribes them on your Mac, with summaries on your own key or a local model. | Your device | Direct | [Vendor says](https://www.byoaik.com/tools/tironian-notes/) |
 | [Verenu](https://verenu.com) | Free dictation app for Windows, Mac and Linux that types what you say, with local models or your own key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/verenu/) |
 | [VideoCaptioner](https://www.videocaptioner.cn) | A subtitle tool that transcribes video and uses an OpenAI-compatible LLM you configure to polish and translate captions. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/videocaptioner/) |
 | [VideoLingo](https://videolingo.io/) | Cuts, translates, aligns and dubs video subtitles in one automated run, on your own model key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/videolingo/) |
 | [VoiceInk](https://tryvoiceink.com/) | Open-source macOS dictation app with local whisper.cpp and bring-your-own-key cloud STT and AI cleanup. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/voiceink/) |
+| [VoxtMini](https://actnow.dev/voxtmini) | Free Mac app that types what you say in any app and translates or rewrites text, with local models or your own keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/voxtmini/) |
 | [Whisper (Obsidian)](https://github.com/nikdanilov/whisper-obsidian-plugin) | Obsidian speech-to-text plugin that transcribes recorded or uploaded audio via any Whisper-compatible API using your own key. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/whisper-obsidian/) |
 | [Whispering](https://epicenter.so/whispering/) | Open-source, local-first dictation and transcription with your own API keys. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/whispering/) |
 | [Whytap](https://whytap.ai) | Free Mac app for dictation, meeting notes and a voice agent, on your own keys or speech models on the Mac. | Your device | Direct | [Read the code](https://www.byoaik.com/tools/whytap/) |
@@ -636,6 +640,6 @@ Each group is in alphabetical order. A tool belongs here if:
 
 ## The data
 
-The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 1 January 2027.
+The list is made from [BYOAIK's open dataset](https://www.byoaik.com/developers/), which you can download as JSON or CSV. It is checked for changes every day. Last changed on 2 January 2027.
 
 The list is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to BYOAIK.
